@@ -10,7 +10,7 @@ A small collection of extensions for [Spring Boot Admin](https://github.com/code
 add the ones you want to your SBA **server**'s classpath.
 
 > Not a flagship project — a handful of extensions extracted from a home setup because they're
-> generally useful. Built against **Spring Boot 4.1 / Spring Boot Admin 4.1**.
+> generally useful. Built against **Spring Boot 4.2 / Spring Boot Admin 4.2**.
 
 ## Modules
 
@@ -31,8 +31,9 @@ Pick the line that matches your Spring Boot Admin server.
 
 | Extensions | Spring Boot | Spring Boot Admin | Branch |
 |---|---|---|---|
-| `4.1.3.x` | 4.1.x | 4.1.3 | `main` |
-| `4.0.10.x` | 4.0.x | 4.0.4 | `4.0` |
+| `4.2.1.x` | 4.2.x | 4.2.0 | `main` |
+| `4.1.4.x` | 4.1.x | 4.1.6 | `4.1` |
+| `4.0.11.x` | 4.0.x | 4.0.4 | `4.0` |
 
 Spring Boot Admin `4.0.x` has no release that fixes
 [GHSA-4jg4-pqcq-xf3x](https://github.com/codecentric/spring-boot-admin/security/advisories/GHSA-4jg4-pqcq-xf3x)

@@ -2,6 +2,11 @@
 
 Each Spring Boot line has its own entries. Versions are `<boot-version>.<revision>`.
 
+## 4.2.1.1 (unreleased)
+
+- Spring Boot 4.2.1 and Spring Boot Admin 4.2.0 on the `main` line (SBA 4.1.3 -> 4.2.0). The 4.1.x line continues on the `4.1` branch.
+- UI modules build with the toolchain SBA 4.2.0 uses: Node v26.15.0, npm 12.2.3, vue 3.5.47, vite 8.4.1, @vitejs/plugin-vue 6.1.1.
+
 ## 4.1.3.1 (2026-11-25)
 
 - Spring Boot 4.1.3 (Spring Boot Admin stays 4.1.3).
