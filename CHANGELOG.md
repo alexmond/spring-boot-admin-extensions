@@ -2,6 +2,10 @@
 
 Each Spring Boot line has its own entries. Versions are `<boot-version>.<revision>`.
 
+## 4.0.11.1 (unreleased)
+
+- Spring Boot 4.0.11 (Spring Boot Admin stays 4.0.4, the newest 4.0.x).
+
 ## 4.0.10.1 (2026-11-25)
 
 - Spring Boot 4.0.10 (Spring Boot Admin stays 4.0.4).
