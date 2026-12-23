@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-A multi-module Maven project of independent extensions for [Spring Boot Admin](https://github.com/codecentric/spring-boot-admin) (SBA). Each module is meant to be dropped onto an SBA **server**'s classpath on its own. Built against **Spring Boot 4.1 / SBA 4.1** (Java 21).
+A multi-module Maven project of independent extensions for [Spring Boot Admin](https://github.com/codecentric/spring-boot-admin) (SBA). Each module is meant to be dropped onto an SBA **server**'s classpath on its own. Built against **Spring Boot 4.1 / SBA 4.1** (Java 21). This is the `4.1` maintenance branch; `main` tracks Boot 4.2.
 
 Three modules, two shapes:
 - `sba-extension-environments`, `sba-extension-live-metrics` — **UI extensions**. Vite/Vue 3 bundles shipped inside a resource jar; SBA serves them from the classpath, no wiring.
@@ -39,7 +39,7 @@ The two UI modules have no Java and skip all three plugins (`*.skip` properties 
 
 ## Versioning & branches
 
-Follows the machine-wide **Spring Boot extension** rule (see global CLAUDE.md): the project version tracks the Boot version it builds against (currently `4.1.1.1-SNAPSHOT` against Boot `4.1.3` / SBA `4.1.3` — i.e. `<boot-version>.<n>`). `master`/`main` tracks the latest Boot minor; older Boot lines get their own named branches. This is the one project where the numeric-only release rule does **not** apply — match the Boot-aligned scheme.
+Follows the machine-wide **Spring Boot extension** rule (see global CLAUDE.md): the project version tracks the Boot version it builds against (currently `4.1.4.1-SNAPSHOT` against Boot `4.1.4` / SBA `4.1.6` — i.e. `<boot-version>.<n>`). `master`/`main` tracks the latest Boot minor; older Boot lines get their own named branches. This is the one project where the numeric-only release rule does **not** apply — match the Boot-aligned scheme.
 
 ## Releasing
 
