@@ -29,7 +29,7 @@ Pick the line that matches your Spring Boot Admin server.
 
 | 4.2.1.x | 4.2.x | 4.2.0
 | 4.1.4.x | 4.1.x | 4.1.6
-| 4.0.11.x | 4.0.x | 4.0.4
+| 4.0.10.x | 4.0.x | 4.0.4
 |===
 
 == Install
